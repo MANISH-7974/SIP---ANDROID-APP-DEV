@@ -1,17 +1,17 @@
-# bistrocafe
+# ChillBill: Offline Restaurant POS App
+Built with Flutter and Dart for the Android App Development SIP.
+Team: Aditya Giri, Manish Kushwah
 
-A new Flutter project.
+## Features
+Cashier billing with GST, PDF invoices, stock control,
+manager dashboard, menu manager. Works fully offline.
 
-## Getting Started
+## Run
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
+## Manager login
+Username: admin   Password: chill123
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Install
+Download the APK from the Releases section.
